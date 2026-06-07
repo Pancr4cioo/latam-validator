@@ -1,0 +1,14 @@
+{
+  "name": "latam-document-validator",
+  "version": "1.0.0",
+  "description": "Validates RUT, CPF, CNPJ, CURP, RFC, DNI, RUC, NIT in a single API call",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
